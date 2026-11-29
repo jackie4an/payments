@@ -63,6 +63,13 @@ func TestError(t *testing.T) {
 			"wallet exists: conflict",
 		},
 		{
+			"unauthenticated",
+			fmt.Errorf("%w: bad token", apperr.ErrUnauthenticated),
+			401,
+			"unauthenticated",
+			"unauthenticated: bad token",
+		},
+		{
 			"validation",
 			invalid.Err(),
 			422,

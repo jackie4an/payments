@@ -11,8 +11,14 @@ import (
 
 // Wrap these to add detail: fmt.Errorf("account %s: %w", id, apperr.ErrNotFound)
 var (
+	// ErrNotFound means the requested resourse doesn't exist
 	ErrNotFound = errors.New("not found")
+	// ErrConflict means the request clashes with the current state, such as
+	// creating something that already exists
 	ErrConflict = errors.New("conflict")
+	// ErrUnauthenticated means the caller didn't prove who they are: a wrong
+	// password, or a token that's missing, invalid, expired or revoked
+	ErrUnauthenticated = errors.New("unauthenticated")
 )
 
 // ValidationError reports which fields of a request are invalid, and why

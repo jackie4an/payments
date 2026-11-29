@@ -48,6 +48,9 @@ func classify(err error) (int, string) {
 	case errors.Is(err, apperr.ErrConflict):
 		return http.StatusConflict, "conflict"
 
+	case errors.Is(err, apperr.ErrUnauthenticated):
+		return http.StatusUnauthorized, "unauthenticated"
+
 	default:
 		return http.StatusInternalServerError, "internal"
 	}
