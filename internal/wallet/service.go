@@ -15,7 +15,7 @@ import (
 )
 
 // SettlementAccount names the system account that funds deposits: the money
-// we hold at our banl, one account per currency
+// we hold at our bank, one account per currency
 const SettlementAccount = "settlement"
 
 // MaxAmount caps a single deposit or transfer, in minor units: a million
@@ -26,7 +26,7 @@ const MaxAmount = 100_000_000
 // ErrWalletNotFound is returned when there's no wallet with the given ID
 var ErrWalletNotFound = fmt.Errorf("wallet %w", apperr.ErrNotFound)
 
-// Money is an amount in minor unis of a currency, like cents for USD. It's
+// Money is an amount in minor units of a currency, like cents for USD. It's
 // an integer, never a float, and it never travels without its currency
 type Money struct {
 	Amount   int64  `json:"amount"`
