@@ -15,9 +15,9 @@ import (
 
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/platform/apperr"
-	"github.com/jackie4an/payment/internal/platform/httpx"
-	"github.com/jackie4an/payment/internal/platform/logging"
+	"github.com/jackie4an/payments/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/logging"
 	"golang.org/x/crypto/ed25519"
 )
 

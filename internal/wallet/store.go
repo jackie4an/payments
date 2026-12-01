@@ -11,8 +11,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/jackie4an/payment/internal/platform/apperr"
-	"github.com/jackie4an/payment/internal/wallet/walletdb"
+	"github.com/jackie4an/payments/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/wallet/walletdb"
 )
 
 // The generated models double as our domain types for now. The aliases mean

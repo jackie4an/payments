@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/jackc/pgx/v5/pgconn"
-	"github.com/jackie4an/payment/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/platform/postgres"
 )
 
 func TestRetry(t *testing.T) {

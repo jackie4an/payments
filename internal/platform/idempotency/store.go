@@ -10,7 +10,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/jackie4an/payment/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/platform/postgres"
 	"github.com/redis/go-redis/v9"
 )
 

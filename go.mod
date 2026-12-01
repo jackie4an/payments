@@ -1,4 +1,4 @@
-module github.com/jackie4an/payment
+module github.com/jackie4an/payments
 
 go 1.27.4
 

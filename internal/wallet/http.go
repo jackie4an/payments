@@ -6,8 +6,8 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
-	"github.com/jackie4an/payment/internal/platform/httpx"
-	"github.com/jackie4an/payment/internal/platform/idempotency"
+	"github.com/jackie4an/payments/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/idempotency"
 )
 
 // The API's JSON shapes. They're separate from the database models on

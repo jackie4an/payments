@@ -6,8 +6,8 @@ import (
 	"fmt"
 
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/platform/apperr"
-	"github.com/jackie4an/payment/internal/wallet/walletdb"
+	"github.com/jackie4an/payments/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/wallet/walletdb"
 )
 
 // ErrInsufficientFunds is returned when a transfer would take a wallet below

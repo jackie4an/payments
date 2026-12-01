@@ -17,8 +17,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/jackie4an/payment/internal/auth/authdb"
-	"github.com/jackie4an/payment/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/auth/authdb"
+	"github.com/jackie4an/payments/internal/platform/apperr"
 )
 
 // Errors clients see. Login and refresh failures say as little as possible

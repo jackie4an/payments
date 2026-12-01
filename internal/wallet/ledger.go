@@ -6,8 +6,8 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
-	"github.com/jackie4an/payment/internal/platform/postgres"
-	"github.com/jackie4an/payment/internal/wallet/walletdb"
+	"github.com/jackie4an/payments/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/wallet/walletdb"
 )
 
 // Posting is one line of a transaction: money in or out of the account

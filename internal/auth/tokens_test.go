@@ -8,8 +8,8 @@ import (
 
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/auth"
-	"github.com/jackie4an/payment/internal/platform/authn"
+	"github.com/jackie4an/payments/internal/auth"
+	"github.com/jackie4an/payments/internal/platform/authn"
 	"golang.org/x/crypto/ed25519"
 )
 

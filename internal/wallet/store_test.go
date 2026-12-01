@@ -8,8 +8,8 @@ import (
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/jackie4an/payment/internal/platform/postgres"
-	"github.com/jackie4an/payment/internal/wallet"
+	"github.com/jackie4an/payments/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/wallet"
 )
 
 // newPool connects to the db in WALLET_TEST_DATABASE_URL. Without it the

@@ -10,8 +10,8 @@ import (
 	"testing"
 
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/platform/idempotency"
-	"github.com/jackie4an/payment/internal/wallet"
+	"github.com/jackie4an/payments/internal/platform/idempotency"
+	"github.com/jackie4an/payments/internal/wallet"
 )
 
 // newAPI returns the wallet API on the test database, wired up like main does

@@ -4,8 +4,8 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/jackie4an/payment/internal/platform/config"
-	"github.com/jackie4an/payment/internal/platform/logging"
+	"github.com/jackie4an/payments/internal/platform/config"
+	"github.com/jackie4an/payments/internal/platform/logging"
 )
 
 // Config is everything the auth service reads from its environment

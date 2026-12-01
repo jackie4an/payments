@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jackie4an/payment/internal/platform/config"
+	"github.com/jackie4an/payments/internal/platform/config"
 )
 
 func TestEnvReportsEveryProble(t *testing.T) {

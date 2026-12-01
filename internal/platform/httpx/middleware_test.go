@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jackie4an/payment/internal/platform/httpx"
-	"github.com/jackie4an/payment/internal/platform/logging"
+	"github.com/jackie4an/payments/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/logging"
 )
 
 func TestRequestID(t *testing.T) {

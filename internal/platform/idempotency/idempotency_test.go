@@ -10,8 +10,8 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
-	"github.com/jackie4an/payment/internal/platform/idempotency"
-	"github.com/jackie4an/payment/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/platform/idempotency"
+	"github.com/jackie4an/payments/internal/platform/postgres"
 )
 
 // newStore uses the database in WALLET_TEST_DATABASE_URL: every services'

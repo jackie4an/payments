@@ -5,8 +5,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/platform/authn"
-	"github.com/jackie4an/payment/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/authn"
+	"github.com/jackie4an/payments/internal/platform/httpx"
 )
 
 // The API's JSON shapes

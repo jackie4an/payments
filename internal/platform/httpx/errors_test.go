@@ -7,8 +7,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/jackie4an/payment/internal/platform/apperr"
-	"github.com/jackie4an/payment/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/platform/httpx"
 )
 
 // errorResponse mirrors the JSON error body, the way a client would see it

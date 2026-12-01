@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/jackie4an/payment/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/httpx"
 )
 
 // The headers: the key a client sends, and the one that marks a reply

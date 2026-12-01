@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/wallet"
+	"github.com/jackie4an/payments/internal/wallet"
 )
 
 // usd is an amount of US cents

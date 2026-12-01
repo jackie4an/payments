@@ -11,13 +11,13 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/jackie4an/payment/internal/platform/config"
-	"github.com/jackie4an/payment/internal/platform/httpx"
-	"github.com/jackie4an/payment/internal/platform/idempotency"
-	"github.com/jackie4an/payment/internal/platform/logging"
-	"github.com/jackie4an/payment/internal/platform/postgres"
-	"github.com/jackie4an/payment/internal/platform/redis"
-	"github.com/jackie4an/payment/internal/wallet"
+	"github.com/jackie4an/payments/internal/platform/config"
+	"github.com/jackie4an/payments/internal/platform/httpx"
+	"github.com/jackie4an/payments/internal/platform/idempotency"
+	"github.com/jackie4an/payments/internal/platform/logging"
+	"github.com/jackie4an/payments/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/platform/redis"
+	"github.com/jackie4an/payments/internal/wallet"
 )
 
 // version is stamped at build time: go build -ldflags "-X main.version=v1.2.3"

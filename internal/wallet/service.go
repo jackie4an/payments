@@ -11,7 +11,7 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
-	"github.com/jackie4an/payment/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/platform/apperr"
 )
 
 // SettlementAccount names the system account that funds deposits: the money

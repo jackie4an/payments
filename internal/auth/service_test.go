@@ -9,9 +9,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/jackie4an/payment/internal/auth"
-	"github.com/jackie4an/payment/internal/platform/authn"
-	"github.com/jackie4an/payment/internal/platform/postgres"
+	"github.com/jackie4an/payments/internal/auth"
+	"github.com/jackie4an/payments/internal/platform/authn"
+	"github.com/jackie4an/payments/internal/platform/postgres"
 )
 
 // newService returns a Service on the database in AUTH_TEST_DATABASE_URL,

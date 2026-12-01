@@ -7,7 +7,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/jackie4an/payment/internal/platform/apperr"
+	"github.com/jackie4an/payments/internal/platform/apperr"
 )
 
 // errorBody is the shape of every error response, from every service
